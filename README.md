@@ -19,14 +19,14 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
-- [Jenkins shared library: Shared defaults and a package name - Part 3](https://brightbot.co.uk/jenkins-shared-lib-shared-defaults-and-a-package-name/)
-- [Marketplace Listing Helper: Photos that don't lag or vanish - Part 6](https://brightbot.co.uk/listing-helper-photos-that-dont-lag-or-vanish/)
-- [Personal finance aggregator: Hargreaves Lansdown, with no API - Part 14](https://brightbot.co.uk/hargreaves-lansdown/)
-- [House-move inventory: Schema migrations with PRAGMA user_version - Part 6](https://brightbot.co.uk/schema-migrations-with-pragma-user-version/)
-- [Jenkins shared library: Extracting the Sync blog stage - Part 2](https://brightbot.co.uk/jenkins-shared-lib-extracting-the-sync-blog-stage/)
-- [Childcare calculator: Doing the top-up maths for sleep-deprived parents - Part 6](https://brightbot.co.uk/the-government-top-up/)
-- [Marketplace Listing Helper: A full-page manager, without a bundler - Part 5](https://brightbot.co.uk/listing-helper-a-full-page-manager-without-a-bundler/)
-- [Personal finance aggregator: Periods, charts, and a phone-sized UI - Part 13](https://brightbot.co.uk/periods-charts-and-a-phone-sized-ui/)
-- [House-move inventory: The SPA: small pieces, no UI library - Part 5](https://brightbot.co.uk/the-spa-small-pieces-no-ui-library/)
-- [Jenkins shared library: Why a shared library - Part 1](https://brightbot.co.uk/jenkins-shared-lib-why-a-shared-library/)
+- [House-move inventory: Status, going? and a history - Part 11](https://brightbot.co.uk/status-going-and-history/)
+- [Personal finance aggregator: Cash, and an audit trail - Part 18](https://brightbot.co.uk/cash-and-an-audit-trail/)
+- [House-move inventory: Built, then deleted: authentication - Part 10](https://brightbot.co.uk/built-then-deleted-auth/)
+- [Personal finance aggregator: Making the nightly sync boring - Part 17](https://brightbot.co.uk/making-the-nightly-sync-boring/)
+- [House-move inventory: Slow PDFs as background jobs - Part 9](https://brightbot.co.uk/slow-pdfs-as-background-jobs/)
+- [Personal finance aggregator: Savings projections - Part 16](https://brightbot.co.uk/savings-projections/)
+- [House-move inventory: Sheets, labels and French - Part 8](https://brightbot.co.uk/sheets-labels-and-french/)
+- [Jenkins shared library: Linting and unit testing the library - Part 4](https://brightbot.co.uk/jenkins-shared-lib-linting-and-unit-testing/)
+- [Marketplace Listing Helper: Linking listings that already exist - Part 7](https://brightbot.co.uk/listing-helper-linking-listings-that-already-exist/)
+- [Personal finance aggregator: Budgets - Part 15](https://brightbot.co.uk/budgets/)
 <!-- FEED-END -->
