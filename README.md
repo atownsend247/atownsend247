@@ -19,14 +19,14 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Tenant isolation: making the database enforce it](https://brightbot.co.uk/saas-tenant-isolation-making-the-database-enforce-it/)
+- [One codebase for web, Android and iOS with Capacitor](https://brightbot.co.uk/saas-one-codebase-for-web-android-and-ios-with-capacitor/)
+- [Why I'm building a multi-tenant app solo](https://brightbot.co.uk/saas-why-im-building-a-multi-tenant-app-solo/)
+- [House-move inventory: Making photo exports smaller - Part 16](https://brightbot.co.uk/making-photo-exports-smaller/)
+- [House-move inventory: A thin export - Part 15](https://brightbot.co.uk/a-thin-export/)
+- [House-move inventory: Jobs that survive a restart - Part 14](https://brightbot.co.uk/jobs-that-survive-a-restart/)
+- [House-move inventory: Deployment and a CI that keeps me honest - Part 13](https://brightbot.co.uk/deployment-and-a-ci-that-keeps-me-honest/)
+- [House-move inventory: Filters, and exporting everything - Part 12](https://brightbot.co.uk/filters-decisions-and-exporting-everything/)
+- [Personal finance aggregator: Card statements and due dates - Part 19](https://brightbot.co.uk/card-statements-and-due-dates/)
 - [House-move inventory: Status, going? and a history - Part 11](https://brightbot.co.uk/status-going-and-history/)
-- [Personal finance aggregator: Cash, and an audit trail - Part 18](https://brightbot.co.uk/cash-and-an-audit-trail/)
-- [House-move inventory: Built, then deleted: authentication - Part 10](https://brightbot.co.uk/built-then-deleted-auth/)
-- [Personal finance aggregator: Making the nightly sync boring - Part 17](https://brightbot.co.uk/making-the-nightly-sync-boring/)
-- [House-move inventory: Slow PDFs as background jobs - Part 9](https://brightbot.co.uk/slow-pdfs-as-background-jobs/)
-- [Personal finance aggregator: Savings projections - Part 16](https://brightbot.co.uk/savings-projections/)
-- [House-move inventory: Sheets, labels and French - Part 8](https://brightbot.co.uk/sheets-labels-and-french/)
-- [Jenkins shared library: Linting and unit testing the library - Part 4](https://brightbot.co.uk/jenkins-shared-lib-linting-and-unit-testing/)
-- [Marketplace Listing Helper: Linking listings that already exist - Part 7](https://brightbot.co.uk/listing-helper-linking-listings-that-already-exist/)
-- [Personal finance aggregator: Budgets - Part 15](https://brightbot.co.uk/budgets/)
 <!-- FEED-END -->
