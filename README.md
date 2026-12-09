@@ -19,6 +19,8 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Jenkins shared library: Deploying to AWS without access keys - Part 5](https://brightbot.co.uk/jenkins-shared-lib-aws-oidc-without-access-keys/)
+- [Choosing an auth provider, and roles that actually work](https://brightbot.co.uk/saas-choosing-an-auth-provider-and-roles-that-work/)
 - [Proving tenants can't see each other](https://brightbot.co.uk/saas-proving-tenants-cant-see-each-other/)
 - [Tenant isolation: making the database enforce it](https://brightbot.co.uk/saas-tenant-isolation-making-the-database-enforce-it/)
 - [One codebase for web, Android and iOS with Capacitor](https://brightbot.co.uk/saas-one-codebase-for-web-android-and-ios-with-capacitor/)
@@ -27,6 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [House-move inventory: A thin export - Part 15](https://brightbot.co.uk/a-thin-export/)
 - [House-move inventory: Jobs that survive a restart - Part 14](https://brightbot.co.uk/jobs-that-survive-a-restart/)
 - [House-move inventory: Deployment and a CI that keeps me honest - Part 13](https://brightbot.co.uk/deployment-and-a-ci-that-keeps-me-honest/)
-- [House-move inventory: Filters, and exporting everything - Part 12](https://brightbot.co.uk/filters-decisions-and-exporting-everything/)
-- [Personal finance aggregator: Card statements and due dates - Part 19](https://brightbot.co.uk/card-statements-and-due-dates/)
 <!-- FEED-END -->
