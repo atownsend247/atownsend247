@@ -19,6 +19,7 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Designing the AWS account layout before writing any infrastructure](https://brightbot.co.uk/saas-designing-the-aws-account-layout-before-writing-infrastructure/)
 - [Jenkins shared library: Deploying to AWS without access keys - Part 5](https://brightbot.co.uk/jenkins-shared-lib-aws-oidc-without-access-keys/)
 - [Choosing an auth provider, and roles that actually work](https://brightbot.co.uk/saas-choosing-an-auth-provider-and-roles-that-work/)
 - [Proving tenants can't see each other](https://brightbot.co.uk/saas-proving-tenants-cant-see-each-other/)
@@ -28,5 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [House-move inventory: Making photo exports smaller - Part 16](https://brightbot.co.uk/making-photo-exports-smaller/)
 - [House-move inventory: A thin export - Part 15](https://brightbot.co.uk/a-thin-export/)
 - [House-move inventory: Jobs that survive a restart - Part 14](https://brightbot.co.uk/jobs-that-survive-a-restart/)
-- [House-move inventory: Deployment and a CI that keeps me honest - Part 13](https://brightbot.co.uk/deployment-and-a-ci-that-keeps-me-honest/)
 <!-- FEED-END -->
