@@ -19,6 +19,7 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [No internet from the API: gateways, VPC endpoints and trade-offs](https://brightbot.co.uk/saas-no-internet-from-the-api/)
 - [Infrastructure as code with CloudFormation, and a pipeline to deploy it](https://brightbot.co.uk/saas-infrastructure-as-code-with-cloudformation/)
 - [Designing the AWS account layout before writing any infrastructure](https://brightbot.co.uk/saas-designing-the-aws-account-layout-before-writing-infrastructure/)
 - [Jenkins shared library: Deploying to AWS without access keys - Part 5](https://brightbot.co.uk/jenkins-shared-lib-aws-oidc-without-access-keys/)
@@ -28,5 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [One codebase for web, Android and iOS with Capacitor](https://brightbot.co.uk/saas-one-codebase-for-web-android-and-ios-with-capacitor/)
 - [Why I'm building a multi-tenant app solo](https://brightbot.co.uk/saas-why-im-building-a-multi-tenant-app-solo/)
 - [House-move inventory: Making photo exports smaller - Part 16](https://brightbot.co.uk/making-photo-exports-smaller/)
-- [House-move inventory: A thin export - Part 15](https://brightbot.co.uk/a-thin-export/)
 <!-- FEED-END -->
