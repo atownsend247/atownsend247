@@ -19,6 +19,9 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Docs hub: Why one hub - Part 1](https://brightbot.co.uk/docs-hub-why-one-hub/)
+- [SSM credentials provider: Why pay per secret? - Part 1](https://brightbot.co.uk/ssm-credentials-provider-why-pay-per-secret/)
+- [Jenkins shared library: Security scanners as pipeline steps - Part 7](https://brightbot.co.uk/jenkins-shared-lib-security-scanners/)
 - [Sending email without wrecking your reputation](https://brightbot.co.uk/saas-sending-email-without-wrecking-your-reputation/)
 - [Jenkins shared library: Narrowing the deploy role and registering docs - Part 6](https://brightbot.co.uk/jenkins-shared-lib-narrowing-the-deploy-role-and-registering-docs/)
 - [No internet from the API: gateways, VPC endpoints and trade-offs](https://brightbot.co.uk/saas-no-internet-from-the-api/)
@@ -26,7 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Designing the AWS account layout before writing any infrastructure](https://brightbot.co.uk/saas-designing-the-aws-account-layout-before-writing-infrastructure/)
 - [Jenkins shared library: Deploying to AWS without access keys - Part 5](https://brightbot.co.uk/jenkins-shared-lib-aws-oidc-without-access-keys/)
 - [Choosing an auth provider, and roles that actually work](https://brightbot.co.uk/saas-choosing-an-auth-provider-and-roles-that-work/)
-- [Proving tenants can't see each other](https://brightbot.co.uk/saas-proving-tenants-cant-see-each-other/)
-- [Tenant isolation: making the database enforce it](https://brightbot.co.uk/saas-tenant-isolation-making-the-database-enforce-it/)
-- [One codebase for web, Android and iOS with Capacitor](https://brightbot.co.uk/saas-one-codebase-for-web-android-and-ios-with-capacitor/)
 <!-- FEED-END -->
