@@ -19,6 +19,7 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [A separate operator back office](https://brightbot.co.uk/saas-a-separate-operator-back-office/)
 - [Docs hub: Why one hub - Part 1](https://brightbot.co.uk/docs-hub-why-one-hub/)
 - [SSM credentials provider: Why pay per secret? - Part 1](https://brightbot.co.uk/ssm-credentials-provider-why-pay-per-secret/)
 - [Jenkins shared library: Security scanners as pipeline steps - Part 7](https://brightbot.co.uk/jenkins-shared-lib-security-scanners/)
@@ -28,5 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Infrastructure as code with CloudFormation, and a pipeline to deploy it](https://brightbot.co.uk/saas-infrastructure-as-code-with-cloudformation/)
 - [Designing the AWS account layout before writing any infrastructure](https://brightbot.co.uk/saas-designing-the-aws-account-layout-before-writing-infrastructure/)
 - [Jenkins shared library: Deploying to AWS without access keys - Part 5](https://brightbot.co.uk/jenkins-shared-lib-aws-oidc-without-access-keys/)
-- [Choosing an auth provider, and roles that actually work](https://brightbot.co.uk/saas-choosing-an-auth-provider-and-roles-that-work/)
 <!-- FEED-END -->
