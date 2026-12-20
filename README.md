@@ -19,14 +19,14 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Jenkins jobs: A seed job and a folder of Groovy - Part 1](https://brightbot.co.uk/jenkins-jobs-a-seed-job-and-a-folder-of-groovy/)
+- [Docs hub: Collecting docs from many repos - Part 2](https://brightbot.co.uk/docs-hub-collecting-docs-from-many-repos/)
+- [SSM credentials provider: A scaffold that had never compiled - Part 2](https://brightbot.co.uk/ssm-credentials-provider-a-scaffold-that-had-never-compiled/)
+- [Jenkins shared library: Who deployed that? An audit trail in DynamoDB - Part 8](https://brightbot.co.uk/jenkins-shared-lib-audit-trail-in-dynamodb/)
 - [A separate operator back office](https://brightbot.co.uk/saas-a-separate-operator-back-office/)
 - [Docs hub: Why one hub - Part 1](https://brightbot.co.uk/docs-hub-why-one-hub/)
 - [SSM credentials provider: Why pay per secret? - Part 1](https://brightbot.co.uk/ssm-credentials-provider-why-pay-per-secret/)
 - [Jenkins shared library: Security scanners as pipeline steps - Part 7](https://brightbot.co.uk/jenkins-shared-lib-security-scanners/)
 - [Sending email without wrecking your reputation](https://brightbot.co.uk/saas-sending-email-without-wrecking-your-reputation/)
 - [Jenkins shared library: Narrowing the deploy role and registering docs - Part 6](https://brightbot.co.uk/jenkins-shared-lib-narrowing-the-deploy-role-and-registering-docs/)
-- [No internet from the API: gateways, VPC endpoints and trade-offs](https://brightbot.co.uk/saas-no-internet-from-the-api/)
-- [Infrastructure as code with CloudFormation, and a pipeline to deploy it](https://brightbot.co.uk/saas-infrastructure-as-code-with-cloudformation/)
-- [Designing the AWS account layout before writing any infrastructure](https://brightbot.co.uk/saas-designing-the-aws-account-layout-before-writing-infrastructure/)
-- [Jenkins shared library: Deploying to AWS without access keys - Part 5](https://brightbot.co.uk/jenkins-shared-lib-aws-oidc-without-access-keys/)
 <!-- FEED-END -->
