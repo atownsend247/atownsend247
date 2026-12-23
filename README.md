@@ -19,14 +19,14 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Photos, and giving them their own encryption key](https://brightbot.co.uk/saas-photos-and-their-own-encryption-key/)
+- [Jenkins jobs: Moving the real jobs in - Part 2](https://brightbot.co.uk/jenkins-jobs-moving-the-real-jobs-in/)
+- [Docs hub: One Docusaurus instance per project - Part 3](https://brightbot.co.uk/docs-hub-one-docusaurus-instance-per-project/)
+- [SSM credentials provider: STS says no - Part 3](https://brightbot.co.uk/ssm-credentials-provider-sts-says-no/)
 - [Free trials and subscriptions with Stripe](https://brightbot.co.uk/saas-free-trials-and-subscriptions-with-stripe/)
 - [Jenkins jobs: A seed job and a folder of Groovy - Part 1](https://brightbot.co.uk/jenkins-jobs-a-seed-job-and-a-folder-of-groovy/)
 - [Docs hub: Collecting docs from many repos - Part 2](https://brightbot.co.uk/docs-hub-collecting-docs-from-many-repos/)
 - [SSM credentials provider: A scaffold that had never compiled - Part 2](https://brightbot.co.uk/ssm-credentials-provider-a-scaffold-that-had-never-compiled/)
 - [Jenkins shared library: Who deployed that? An audit trail in DynamoDB - Part 8](https://brightbot.co.uk/jenkins-shared-lib-audit-trail-in-dynamodb/)
 - [A separate operator back office](https://brightbot.co.uk/saas-a-separate-operator-back-office/)
-- [Docs hub: Why one hub - Part 1](https://brightbot.co.uk/docs-hub-why-one-hub/)
-- [SSM credentials provider: Why pay per secret? - Part 1](https://brightbot.co.uk/ssm-credentials-provider-why-pay-per-secret/)
-- [Jenkins shared library: Security scanners as pipeline steps - Part 7](https://brightbot.co.uk/jenkins-shared-lib-security-scanners/)
-- [Sending email without wrecking your reputation](https://brightbot.co.uk/saas-sending-email-without-wrecking-your-reputation/)
 <!-- FEED-END -->
