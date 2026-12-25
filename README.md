@@ -19,6 +19,7 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Safe exports and data retention](https://brightbot.co.uk/saas-safe-exports-and-data-retention/)
 - [Jenkins jobs: One job per CloudFormation stack - Part 3](https://brightbot.co.uk/jenkins-jobs-one-job-per-cloudformation-stack/)
 - [Docs hub: Serving it from an LXC - Part 4](https://brightbot.co.uk/docs-hub-serving-it-from-an-lxc/)
 - [Photos, and giving them their own encryption key](https://brightbot.co.uk/saas-photos-and-their-own-encryption-key/)
@@ -28,5 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Free trials and subscriptions with Stripe](https://brightbot.co.uk/saas-free-trials-and-subscriptions-with-stripe/)
 - [Jenkins jobs: A seed job and a folder of Groovy - Part 1](https://brightbot.co.uk/jenkins-jobs-a-seed-job-and-a-folder-of-groovy/)
 - [Docs hub: Collecting docs from many repos - Part 2](https://brightbot.co.uk/docs-hub-collecting-docs-from-many-repos/)
-- [SSM credentials provider: A scaffold that had never compiled - Part 2](https://brightbot.co.uk/ssm-credentials-provider-a-scaffold-that-had-never-compiled/)
 <!-- FEED-END -->
