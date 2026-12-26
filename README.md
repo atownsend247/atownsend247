@@ -19,6 +19,8 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Jenkins jobs: A dashboards job that commits back - Part 4](https://brightbot.co.uk/jenkins-jobs-a-dashboards-job-that-commits-back/)
+- [Docs hub: Letting projects register themselves - Part 5](https://brightbot.co.uk/docs-hub-letting-projects-register-themselves/)
 - [Safe exports and data retention](https://brightbot.co.uk/saas-safe-exports-and-data-retention/)
 - [Jenkins jobs: One job per CloudFormation stack - Part 3](https://brightbot.co.uk/jenkins-jobs-one-job-per-cloudformation-stack/)
 - [Docs hub: Serving it from an LXC - Part 4](https://brightbot.co.uk/docs-hub-serving-it-from-an-lxc/)
@@ -27,6 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Docs hub: One Docusaurus instance per project - Part 3](https://brightbot.co.uk/docs-hub-one-docusaurus-instance-per-project/)
 - [SSM credentials provider: STS says no - Part 3](https://brightbot.co.uk/ssm-credentials-provider-sts-says-no/)
 - [Free trials and subscriptions with Stripe](https://brightbot.co.uk/saas-free-trials-and-subscriptions-with-stripe/)
-- [Jenkins jobs: A seed job and a folder of Groovy - Part 1](https://brightbot.co.uk/jenkins-jobs-a-seed-job-and-a-folder-of-groovy/)
-- [Docs hub: Collecting docs from many repos - Part 2](https://brightbot.co.uk/docs-hub-collecting-docs-from-many-repos/)
 <!-- FEED-END -->
