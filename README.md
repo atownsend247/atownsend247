@@ -19,6 +19,7 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Planned maintenance without a database](https://brightbot.co.uk/saas-planned-maintenance-without-a-database/)
 - [Jenkins jobs: A dashboards job that commits back - Part 4](https://brightbot.co.uk/jenkins-jobs-a-dashboards-job-that-commits-back/)
 - [Docs hub: Letting projects register themselves - Part 5](https://brightbot.co.uk/docs-hub-letting-projects-register-themselves/)
 - [Safe exports and data retention](https://brightbot.co.uk/saas-safe-exports-and-data-retention/)
@@ -28,5 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Jenkins jobs: Moving the real jobs in - Part 2](https://brightbot.co.uk/jenkins-jobs-moving-the-real-jobs-in/)
 - [Docs hub: One Docusaurus instance per project - Part 3](https://brightbot.co.uk/docs-hub-one-docusaurus-instance-per-project/)
 - [SSM credentials provider: STS says no - Part 3](https://brightbot.co.uk/ssm-credentials-provider-sts-says-no/)
-- [Free trials and subscriptions with Stripe](https://brightbot.co.uk/saas-free-trials-and-subscriptions-with-stripe/)
 <!-- FEED-END -->
