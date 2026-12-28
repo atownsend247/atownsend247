@@ -19,6 +19,8 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Jenkins jobs: Production gates and no more AWS keys - Part 5](https://brightbot.co.uk/jenkins-jobs-production-gates-and-no-more-aws-keys/)
+- [Docs hub: A blog for every project - Part 6](https://brightbot.co.uk/docs-hub-a-blog-for-every-project/)
 - [Planned maintenance without a database](https://brightbot.co.uk/saas-planned-maintenance-without-a-database/)
 - [Jenkins jobs: A dashboards job that commits back - Part 4](https://brightbot.co.uk/jenkins-jobs-a-dashboards-job-that-commits-back/)
 - [Docs hub: Letting projects register themselves - Part 5](https://brightbot.co.uk/docs-hub-letting-projects-register-themselves/)
@@ -27,6 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Docs hub: Serving it from an LXC - Part 4](https://brightbot.co.uk/docs-hub-serving-it-from-an-lxc/)
 - [Photos, and giving them their own encryption key](https://brightbot.co.uk/saas-photos-and-their-own-encryption-key/)
 - [Jenkins jobs: Moving the real jobs in - Part 2](https://brightbot.co.uk/jenkins-jobs-moving-the-real-jobs-in/)
-- [Docs hub: One Docusaurus instance per project - Part 3](https://brightbot.co.uk/docs-hub-one-docusaurus-instance-per-project/)
-- [SSM credentials provider: STS says no - Part 3](https://brightbot.co.uk/ssm-credentials-provider-sts-says-no/)
 <!-- FEED-END -->
