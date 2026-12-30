@@ -19,6 +19,9 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Designing a Personalised 3D Printed Tattoo Gift Ticket](https://brightbot.co.uk/brightbot-design-a-personalised-3d-printed-tattoo-gift-ticket/)
+- [Jenkins jobs: Jobs that only know the environment and the branch - Part 6](https://brightbot.co.uk/jenkins-jobs-jobs-that-only-know-the-environment-and-the-branch/)
+- [Preparing for ISO 27001 as you go](https://brightbot.co.uk/saas-preparing-for-iso-27001-as-you-go/)
 - [Jenkins jobs: Production gates and no more AWS keys - Part 5](https://brightbot.co.uk/jenkins-jobs-production-gates-and-no-more-aws-keys/)
 - [Docs hub: A blog for every project - Part 6](https://brightbot.co.uk/docs-hub-a-blog-for-every-project/)
 - [Planned maintenance without a database](https://brightbot.co.uk/saas-planned-maintenance-without-a-database/)
@@ -26,7 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Docs hub: Letting projects register themselves - Part 5](https://brightbot.co.uk/docs-hub-letting-projects-register-themselves/)
 - [Safe exports and data retention](https://brightbot.co.uk/saas-safe-exports-and-data-retention/)
 - [Jenkins jobs: One job per CloudFormation stack - Part 3](https://brightbot.co.uk/jenkins-jobs-one-job-per-cloudformation-stack/)
-- [Docs hub: Serving it from an LXC - Part 4](https://brightbot.co.uk/docs-hub-serving-it-from-an-lxc/)
-- [Photos, and giving them their own encryption key](https://brightbot.co.uk/saas-photos-and-their-own-encryption-key/)
-- [Jenkins jobs: Moving the real jobs in - Part 2](https://brightbot.co.uk/jenkins-jobs-moving-the-real-jobs-in/)
 <!-- FEED-END -->
