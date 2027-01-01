@@ -19,6 +19,7 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 ## Recent blog posts
 
 <!-- FEED-START -->
+- [Jenkins jobs: Who deployed that? - Part 7](https://brightbot.co.uk/jenkins-jobs-who-deployed-that/)
 - [Screenshot tests and user guides that stay true](https://brightbot.co.uk/saas-screenshot-tests-and-user-guides-that-stay-true/)
 - [Designing a Personalised 3D Printed Tattoo Gift Ticket](https://brightbot.co.uk/brightbot-design-a-personalised-3d-printed-tattoo-gift-ticket/)
 - [Jenkins jobs: Jobs that only know the environment and the branch - Part 6](https://brightbot.co.uk/jenkins-jobs-jobs-that-only-know-the-environment-and-the-branch/)
@@ -28,5 +29,4 @@ If you’re into coding, home labs, automation, or even just geeking out about p
 - [Planned maintenance without a database](https://brightbot.co.uk/saas-planned-maintenance-without-a-database/)
 - [Jenkins jobs: A dashboards job that commits back - Part 4](https://brightbot.co.uk/jenkins-jobs-a-dashboards-job-that-commits-back/)
 - [Docs hub: Letting projects register themselves - Part 5](https://brightbot.co.uk/docs-hub-letting-projects-register-themselves/)
-- [Safe exports and data retention](https://brightbot.co.uk/saas-safe-exports-and-data-retention/)
 <!-- FEED-END -->
